@@ -1,3 +1,16 @@
 # CobaltoSec Security Advisories
 
-Security research advisories published by CobaltoSec.
+Security research advisories published by CobaltoSec. We focus on AI/MCP attack surfaces — MCP servers, AI agent frameworks, and LLM-integrated applications.
+
+See our [disclosure policy](https://github.com/CobaltoSec/disclosure-policy) for timelines and contact.
+
+## Published Advisories
+
+| GHSA | Package | Severity | Type | Published |
+|------|---------|----------|------|-----------|
+| [GHSA-jgxf-j67w-w284](https://github.com/advisories/GHSA-jgxf-j67w-w284) | campertunity-ai-tools | High | SSRF | 2026-07-08 |
+| [GHSA-prc4-649r-564g](https://github.com/advisories/GHSA-prc4-649r-564g) | localparse-mcp | High | SSRF | 2026-07-08 |
+| [GHSA-32vx-mq6h-p8f3](https://github.com/advisories/GHSA-32vx-mq6h-p8f3) | emilia-protocol | High | Prompt Template Injection | 2026-07-08 |
+| [GHSA-wx78-8jx3-wcv9](https://github.com/advisories/GHSA-wx78-8jx3-wcv9) | @tensorfeed/mcp-server | High | XSS / Output Injection | 2026-07-08 |
+
+*More advisories in coordination — published as disclosure windows close.*
